@@ -1,0 +1,9 @@
+{"layers": 2, "width": 2000, "K": 20.0, "p": 1.0, "lr": 0.02, "epochs": 2, "acc": 89.77999687194824, "sec": 18.3, "impl": "mlp_fuller"}
+{"layers": 1, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 1, "acc": 96.79999947547913, "sec": 14.6, "impl": "ref_faithful_mlp"}
+{"layers": 2, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 1, "acc": 95.29999494552612, "sec": 14.8, "impl": "ref_faithful_mlp"}
+{"layers": 3, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 1, "acc": 93.01999807357788, "sec": 15.4, "impl": "ref_faithful_mlp"}
+{"layers": 2, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 1, "acc": 95.05999684333801, "sec": 15.5, "impl": "ref_faithful_mlp"}
+{"layers": 3, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 1, "acc": 93.40999722480774, "sec": 16.3, "impl": "ref_faithful_mlp"}
+{"layers": 2, "width": 2000, "t_inv": 12.0, "lr": 0.01, "epochs": 1, "acc": 94.3399965763092, "sec": 15.6, "impl": "ref_faithful_mlp"}
+{"layers": 2, "width": 2000, "t_inv": 30.0, "lr": 0.02, "epochs": 1, "acc": 94.6399986743927, "sec": 15.9, "impl": "ref_faithful_mlp"}
+{"layers": 2, "width": 2000, "t_inv": 12.0, "lr": 0.05, "epochs": 3, "acc": 94.3299949169159, "sec": 16.5, "impl": "ref_faithful_mlp"}

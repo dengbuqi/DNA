@@ -1,0 +1,7 @@
+{"mode": "softmax", "cells": 16, "lr": 0.02, "epochs": 40, "best": 11.35}
+{"mode": "softmax", "cells": 16, "lr": 0.02, "epochs": 40, "best": 88.91}
+{"mode": "vote", "cells": 16, "lr": 0.02, "epochs": 40, "best": 93.15}
+{"mode": "softmax", "cells": 16, "lr": 0.05, "epochs": 200, "best": 93.4}
+{"mode": "vote", "cells": 16, "lr": 0.05, "epochs": 200, "best": 96.23}
+{"input": "pixels", "mode": "vote", "cells": 16, "lr": 0.05, "epochs": 200, "best": 92.02}
+{"input": "features", "mode": "vote", "cells": 64, "lr": 0.05, "epochs": 200, "best": 96.32}
